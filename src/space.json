@@ -1,0 +1,8 @@
+{
+  "description": "美容日程空间：美甲烫睫毛护肤提醒、扭蛋、私人SNS、周期记录。",
+  "entry": "client/dist/index.html",
+  "name": "美容日程主页",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "beauty-schedule-home"
+}

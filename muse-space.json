@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "美容日程主页",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "美容",
+    "日程提醒",
+    "打卡"
+  ],
+  "summary": "美容项目周期提醒、打卡扭蛋与私人动态",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

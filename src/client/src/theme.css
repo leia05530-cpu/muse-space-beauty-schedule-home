@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+  --text-4xl: 36px; --text-4xl--line-height: 40px;
+  --text-5xl: 48px; --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #fff5f7;
+  --surface: #ffffff;
+  --surface2: #ffeef3;
+  --text: #4a2438;
+  --dim: #9a7285;
+  --border: #f3d7e0;
+  --accent: #e75480;
+  --on-accent: #ffffff;
+  --mint: #3aa88a;
+  --gold: #f2b84b;
+  --plum: #4a2438;
+  --radius: 18px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #22131c;
+    --surface: #2f1b27;
+    --surface2: #3a2231;
+    --text: #fbe9f0;
+    --dim: #c49aad;
+    --border: #4a2c3d;
+    --accent: #f27ba3;
+    --on-accent: #33101f;
+    --mint: #4cc2a2;
+    --gold: #f2b84b;
+    --plum: #fbe9f0;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+  body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif; }
+}
+
+@keyframes capsule-pop {
+  0% { transform: translateY(-46px) scale(.6) rotate(-14deg); opacity: 0; }
+  55% { transform: translateY(6px) scale(1.08) rotate(6deg); opacity: 1; }
+  75% { transform: translateY(-4px) scale(.98) rotate(-2deg); }
+  100% { transform: translateY(0) scale(1) rotate(0); opacity: 1; }
+}
+.capsule-pop { animation: capsule-pop .65s cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes wiggle {
+  0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); }
+}
+.wiggle { animation: wiggle .5s ease-in-out 3; }
+@media (prefers-reduced-motion: reduce) {
+  .capsule-pop, .wiggle { animation: none; }
+}
